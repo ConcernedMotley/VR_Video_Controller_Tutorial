@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement style="flex-grow: 1; align-items: flex-start; justify-content: space-around; align-self: center; align-content: flex-start; width: 400px; height: 200px; background-color: rgba(0, 0, 0, 0.96); flex-direction: row; padding-top: 24px; padding-bottom: 24px;">
+        <ui:Button text="- 5" name="backTrack" />
+        <ui:Button text="PAUSE" name="pause" />
+        <ui:Button text="PLAY" name="play" />
+        <ui:Button text="+ 5" name="FastFwd" />
+    </ui:VisualElement>
+</ui:UXML>
